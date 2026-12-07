@@ -49,7 +49,7 @@ function captureHtml(name, html, width, height) {
 
   execFileSync(
     'sips',
-    ['-s', 'format', 'jpeg', '-s', 'formatOptions', '92', pngFile, '--out', jpgFile],
+    ['-s', 'format', 'jpeg', '-s', 'formatOptions', '76', pngFile, '--out', jpgFile],
     { stdio: 'pipe' },
   );
 
